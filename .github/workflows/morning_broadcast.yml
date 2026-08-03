@@ -25,6 +25,13 @@ jobs:
         run: |
           pip install requests gtts
 
+      - name: Show morning_broadcast.py
+        run: |
+          pwd
+          ls -la
+          echo "===== morning_broadcast.py ====="
+          cat morning_broadcast.py
+
       - name: Generate Gospel Morning Broadcast
         run: |
           python morning_broadcast.py
